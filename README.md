@@ -1,5 +1,8 @@
 # tinydrop
 
+> [!IMPORTANT]
+> This repository is archived. tinydrop now lives in [mimukit/tinycast-plugins](https://github.com/mimukit/tinycast-plugins), in [plugins/tinydrop](https://github.com/mimukit/tinycast-plugins/tree/main/plugins/tinydrop). Open new issues and pull requests there.
+
 A [Raindrop.io](https://raindrop.io) extension for the [Tinycast](https://github.com/abue-ammar/tinycast) launcher on macOS. It keeps your bookmarks in a local SQLite database, so search never waits on the network and works offline. Writes go straight to the Raindrop API.
 
 - Type a few letters and open the bookmark you want, from a local full-text index over titles, links, tags, notes, excerpts and highlights
